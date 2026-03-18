@@ -14,3 +14,6 @@ This project contains data analysis and visualizations of IPL 2024 matches.
 1. Clone the repository:
    ```bash
    git clone https://github.com/Arjun9359/ipl-cricket-data-analysis.gitu
+
+   author:arjun pawar
+   under the licance:MIT
